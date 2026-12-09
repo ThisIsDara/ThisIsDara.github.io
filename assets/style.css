@@ -249,6 +249,8 @@ a { color: inherit; }
   border-bottom: 1px solid var(--border);
 }
 
+.project__media picture { display: block; height: 100%; }
+
 .project__media img {
   display: block;
   width: 100%;
