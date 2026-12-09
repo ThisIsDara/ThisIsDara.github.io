@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dara | native tools for Windows</title>
+<meta name="description" content="Small, sharp Windows tools built in C++ and Qt. Whisper, a native Kick chat client, and Wisp, an instant app launcher.">
+<link rel="icon" href="assets/icons/avatar.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav__inner">
+    <a class="nav__brand" href="#top">
+      <img class="nav__mark nav__mark--round" src="assets/icons/avatar.png" alt="">
+      <span class="nav__name">dara</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--ghost btn--sm" href="https://github.com/ThisIsDara">
+        <svg width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        GitHub</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero__inner">
+      <div class="hero__brand reveal">
+        <img class="hero__icon hero__icon--round" src="assets/icons/avatar.png" alt="Dara">
+        <span class="hero__brand-name">dara</span>
+      </div>
+      <div class="badge reveal">C++ &middot; Qt 6 &middot; Windows</div>
+      <h1 class="hero__title reveal">Small tools,<br>made to <span class="accent">disappear</span></h1>
+      <p class="hero__lede reveal">
+        I build native Windows apps for the things I use every day. No Electron,
+        no embedded browser &mdash; just C++ and QML, starting fast and staying out of the way.
+      </p>
+      <div class="hero__cta reveal">
+        <a class="btn btn--primary" href="#projects">
+          Browse the projects
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M1 7h12M7 1l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="btn btn--ghost" href="mailto:darakiani2@gmail.com">Get in touch</a>
+      </div>
+      <p class="hero__note reveal">per-user installs &middot; no admin &middot; no telemetry</p>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <div class="section-head reveal">
+      <h2 class="section-title">Two things I use daily</h2>
+      <p class="section-sub">Built first for myself, then shipped for anyone who wants them.</p>
+    </div>
+
+    <div class="project-grid">
+
+      <article class="project project--whisper reveal">
+        <a class="project__media" href="https://thisisdara.github.io/Whisper/" aria-label="Open the Whisper website">
+          <img src="assets/shots/whisper.png" alt="Whisper showing live Kick chat with emotes" loading="lazy">
+        </a>
+        <div class="project__body">
+          <div class="project__head">
+            <img class="project__icon" src="assets/icons/whisper.png" alt="">
+            <div>
+              <h3 class="project__name">Whisper</h3>
+              <p class="project__kind">Chat client for kick.com</p>
+            </div>
+            <span class="project__pill">v0.5.9</span>
+          </div>
+          <p class="project__text">
+            A native chat client in the spirit of Chatterino for Twitch. Read and write
+            chat with animated 7TV emotes, keep channels in tabs, and moderate &mdash; without
+            a browser underneath.
+          </p>
+          <div class="project__tags">
+            <span class="tag">Kick</span>
+            <span class="tag">7TV emotes</span>
+            <span class="tag">Tabs</span>
+            <span class="tag">Moderation</span>
+          </div>
+          <div class="project__actions">
+            <a class="btn btn--accent" href="https://thisisdara.github.io/Whisper/">Visit site</a>
+            <a class="btn btn--ghost" href="https://github.com/ThisIsDara/Whisper">Source</a>
+            <a class="btn btn--ghost" href="https://github.com/ThisIsDara/Whisper/releases/latest">Download</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project project--wisp reveal">
+        <a class="project__media" href="https://thisisdara.github.io/Wisp/" aria-label="Open the Wisp website">
+          <img src="assets/shots/wisp.png" alt="Wisp launcher searching installed apps" loading="lazy">
+        </a>
+        <div class="project__body">
+          <div class="project__head">
+            <img class="project__icon" src="assets/icons/wisp.png" alt="">
+            <div>
+              <h3 class="project__name">Wisp</h3>
+              <p class="project__kind">Instant app launcher</p>
+            </div>
+            <span class="project__pill">v0.1.9.1</span>
+          </div>
+          <p class="project__text">
+            Press Alt+Space anywhere, type a few letters, hit Enter. Wisp finds apps and
+            files instantly, keeps your favorites one keypress away, and is gone before you
+            finish thinking about it.
+          </p>
+          <div class="project__tags">
+            <span class="tag">Alt+Space</span>
+            <span class="tag">Favorites</span>
+            <span class="tag">60fps</span>
+            <span class="tag">GPLv3</span>
+          </div>
+          <div class="project__actions">
+            <a class="btn btn--accent" href="https://thisisdara.github.io/Wisp/">Visit site</a>
+            <a class="btn btn--ghost" href="https://github.com/ThisIsDara/Wisp">Source</a>
+            <a class="btn btn--ghost" href="https://github.com/ThisIsDara/Wisp/releases/latest">Download</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="openband" id="about">
+    <div class="openband__inner reveal">
+      <div class="openband__copy">
+        <h2 class="openband__title">Native by default</h2>
+        <p class="openband__sub">C++ and Qt 6/QML. Small binaries, real windows, no web view doing the work.</p>
+      </div>
+      <div class="openband__actions">
+        <a class="btn btn--ghost" href="https://github.com/ThisIsDara">Everything on GitHub</a>
+        <a class="btn btn--ghost" href="mailto:darakiani2@gmail.com">Say hello</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot__inner">
+    <a class="foot__brand" href="#top">
+      <img class="nav__mark nav__mark--round" src="assets/icons/avatar.png" alt="">
+      <span class="foot__name">dara</span>
+    </a>
+    <ul class="foot__links">
+      <li><a href="https://thisisdara.github.io/Whisper/">Whisper</a></li>
+      <li><a href="https://thisisdara.github.io/Wisp/">Wisp</a></li>
+      <li><a href="https://github.com/ThisIsDara">GitHub</a></li>
+      <li><a href="mailto:darakiani2@gmail.com">Contact</a></li>
+    </ul>
+    <p class="foot__legal">&copy; 2026 Dara &middot; built on Windows, with C++ and QML</p>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
